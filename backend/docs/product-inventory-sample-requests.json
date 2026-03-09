@@ -1,0 +1,53 @@
+{
+  "products": {
+    "addProduct": {
+      "method": "POST",
+      "url": "/api/products",
+      "body": {
+        "productId": "PRD-1001",
+        "productName": "Industrial Lubricant",
+        "category": "Maintenance",
+        "price": 249.5,
+        "supplier": "Global Supplies Ltd"
+      }
+    },
+    "updateProduct": {
+      "method": "PUT",
+      "url": "/api/products/:id",
+      "body": {
+        "productName": "Industrial Lubricant - Premium",
+        "price": 269.99
+      }
+    }
+  },
+  "inventory": {
+    "addStock": {
+      "method": "POST",
+      "url": "/api/inventory/add",
+      "body": {
+        "branch": "65f0c0f1f5ab126f4974a900",
+        "product": "65f0c0f1f5ab126f4974a999",
+        "quantity": 120
+      }
+    },
+    "updateStock": {
+      "method": "PUT",
+      "url": "/api/inventory/update",
+      "body": {
+        "branch": "65f0c0f1f5ab126f4974a900",
+        "product": "65f0c0f1f5ab126f4974a999",
+        "quantity": 95
+      }
+    },
+    "transferStock": {
+      "method": "POST",
+      "url": "/api/inventory/transfer",
+      "body": {
+        "product": "65f0c0f1f5ab126f4974a999",
+        "sourceBranch": "65f0c0f1f5ab126f4974a900",
+        "destinationBranch": "65f0c0f1f5ab126f4974a901",
+        "quantity": 20
+      }
+    }
+  }
+}

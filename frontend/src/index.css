@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 antialiased;
+  background-image:
+    radial-gradient(at 10% 10%, rgba(14, 165, 233, 0.1) 0px, transparent 40%),
+    radial-gradient(at 80% 0%, rgba(16, 185, 129, 0.1) 0px, transparent 45%);
+  min-height: 100vh;
+  transition: background-color 500ms ease, color 500ms ease, background-image 500ms ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  transition: background-color 500ms ease, border-color 500ms ease, color 500ms ease, box-shadow 500ms ease;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background: #0f172a;
+  color: #f9fafb;
+}
+
+.dark .bg-white,
+.dark .bg-white\/90 {
+  background-color: #1f2937 !important;
+}
+
+.dark .border-slate-200,
+.dark .border-slate-300 {
+  border-color: #374151 !important;
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  color: #f9fafb !important;
+}
+
+.dark .text-slate-700,
+.dark .text-slate-600,
+.dark .text-slate-500 {
+  color: #9ca3af !important;
+}
+
+.dark .bg-slate-100,
+.dark .bg-slate-50 {
+  background-color: #111827 !important;
+}
+
+.dark .shadow-lg,
+.dark .shadow-panel {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
+}
+
+.dark aside {
+  background-color: #111827 !important;
+  border-color: #374151 !important;
+}
+
+.dark table {
+  background-color: #111827;
+}
+
+.dark thead {
+  background-color: #1f2937 !important;
+}
+
+.dark tbody tr {
+  border-color: #374151 !important;
+}
+
+.dark tbody tr:hover {
+  background-color: #374151 !important;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #111827 !important;
+  color: #f9fafb !important;
+  border-color: #374151 !important;
+}
+
+.dark ::placeholder {
+  color: #6b7280;
+}

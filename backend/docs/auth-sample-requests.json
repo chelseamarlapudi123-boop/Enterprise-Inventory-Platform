@@ -1,0 +1,38 @@
+{
+  "registerAdmin": {
+    "method": "POST",
+    "url": "/api/auth/register",
+    "body": {
+      "name": "System Admin",
+      "email": "admin@enterprise.com",
+      "password": "StrongPass123!",
+      "role": "admin"
+    }
+  },
+  "registerManager": {
+    "method": "POST",
+    "url": "/api/auth/register",
+    "body": {
+      "name": "Branch Manager",
+      "email": "manager@enterprise.com",
+      "password": "StrongPass123!",
+      "role": "manager",
+      "branch": "65f0c0f1f5ab126f4974a921"
+    }
+  },
+  "login": {
+    "method": "POST",
+    "url": "/api/auth/login",
+    "body": {
+      "email": "manager@enterprise.com",
+      "password": "StrongPass123!"
+    }
+  },
+  "getCurrentUser": {
+    "method": "GET",
+    "url": "/api/auth/me",
+    "headers": {
+      "Authorization": "Bearer <JWT_TOKEN>"
+    }
+  }
+}
